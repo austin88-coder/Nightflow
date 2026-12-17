@@ -1,0 +1,43 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<meta name="theme-color" content="#111025">
+
+<title>NightFlow</title>
+
+<style>
+
+*{box-sizing:border-box}
+
+
+body{margin:0;padding:20px;background:#111025;color:white;font-family:Arial,sans-serif}
+
+header{text-align:center;padding:25px 0}
+
+h1{font-size:38px;color:#c8b5ff}
+
+p{color:#aaa}
+
+.card{background:#201d3b;padding:18px;border-radius:18px;margin:15px 0}
+
+button,input,select{padding:13px;border:0;border-radius:10px;font-size:15px}
+
+button{background:#9275ed;color:white;font-weight:bold}
+
+input,select{background:#302b50;color:white;width:100%;margin:6px 0}
+
+.full{width:100%;margin-top:10px}
+
+.activity{display:flex;align-items:center;gap:10px;background:#302b50;padding:12px;border-radius:12px;margin:9px 0}
+
+.activity
+  
